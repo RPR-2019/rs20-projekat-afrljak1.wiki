@@ -21,4 +21,29 @@
 21. Da li korisnik treba imati mogućnost da izabere najveću brzinu vozila, vrstu goriva koju automobil koristi, kapacitet motora, kapacitet spremnika za gorivo, vrsta mjenjača?
 22. Da li se mora ograniciti broj vozila koji moze dnevno obaviti tehnicki pregled, npr dnevno samo 5 vozila i ako dode do prekoracenja da se ispise poruka upozorenja?  
 
+### Odgovori na pitanja:
+
+1. Da.
+2. Poželjno je unijeti navedene informacije, posebno kontakt informacije.
+3. Da, korisnik treba imati mogućnost odabira vrste tehničkog pregleda.
+4. Da, bitno je naglasiti stanje vozila, kako bi se vozilo moglo posebno tretirati u slučaju velike starosti i sl.
+5. Da.
+6. Da, često je zbog nekih dodatnih dijelova i popravki specijalnih dijelova potrebno naglasiti koja je marka vozila.
+7. Da.
+8. Dovoljno je unijeti datum registracije i registarsih oznaka.
+9. Neka ovo budu opcionalne informacije.
+10. Korisnik može unijeti kratak opis problema ili sumnje na problem.
+11. Sve dodatne informacije o vozilu se ne moraju unijeti, ali je poželjno da postoji opcija da se unesu.
+12. Da, poželjno je da korisnik vidi cijenu tehničkog pregleda.
+13. Da.
+14. Potrebno je čuvati informacije o pregledima u bazi, kako bi tehničko lice moglo imati uvid i to šta je prethodno eventualno popravljano na određenom vozili.
+15. Dovoljna je jedna baza.
+16. Korisnik treba imati mogućnost ostavljanja kratkog komentara i ocjene na izvršeni tehnički pregled.
+17. Da.
+18. Help opcija je uvijek potrebna, kako bi korisnici imali uputstvo kako ispravno koristiti aplikaciju.
+19. Samo ona polja koja su obavezna za unos trebaju imati i validaciju.
+20. Ako korisnik već može sam da bira termin, potrebno mu je ponuditi listu slobodnih termina.
+21. Da.
+22. Postavite ograničenje na broj pregleda ili uskladite preglede sa slobodnim satima.
+
 
